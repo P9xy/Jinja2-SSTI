@@ -38,10 +38,11 @@ So, as we said, we are going to send the data (name) via an HTML form with POST 
 > cd ssti-lab
 > source bin/activate (alternatively Scripts\activate or sth similar on Windows)
 > ```
->
+> ```
 > git clone https://github.com/P9xy/Jinja2-SSTI.git
 > cd Jinja2-SSTI
 > pip install -r requirements.txt
+> ```
 
 **Once satisfied**, you can run the server using `python3 vulnerable_app.py`. It will print the URL or the port to reach the service on your local machine. Typically http://127.0.0.1:5000.
 Click on the link and you will see a very simple web page. It is our lab and we are going to try to exploit it in order to execute arbitrary commands on our machine. 
