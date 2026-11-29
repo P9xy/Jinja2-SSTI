@@ -1,7 +1,7 @@
 # Jinja2-SSTI
 In this little lab, we are exploring the fundamentals of Jinja2 template engine with Flask and it's exploitation
 
-# What is Jinja2 and how can it be vulnerable and thus be exploited?
+# What is Jinja2 and how it can be vulnerable and thus be exploited?
 ## Introduction
 > Jinja2 is a template engine that lets you inject data into a template without needing to group data and template all together. It allows us to generate dynamic web pages via it's simple syntax.
 > For example, let's say we have an HTML page that should be unique for each person. Maybe we would want to change the title to something more personalized like : Hi Name. In this case we could use PHP or another programming language in order to get the name and then store it in a variable and display it in a title or something else. But using PHP can be a little annoying if you don't want the HTML code to be mixed up with the logic, also it can be an unnecessary mean of simply adding a dynamic variable into an html page.
