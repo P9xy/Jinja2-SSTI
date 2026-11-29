@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	{% if name %}
+		<title>{{ name }}</title>
+	{% else %}
+		<title>Test SSTI</title>
+	{% endif %}
+</head>
+<body>
+	<form method="POST">
+		<label for="nom">Name: </label>
+		<input type="text" id="name" name="name">
+		<button type="submit">Send</button>
+	</form>
+	{% if name %}
+                <h1>{{ message }} !</h1>
+        {% endif %}
+</body>
+</html>
