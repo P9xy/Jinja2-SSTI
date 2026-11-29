@@ -21,7 +21,7 @@ So, as we said, we are going to send the data (name) via an HTML form with POST 
 
 > ```
 > <form method="POST">
->        <label for="nom">Name: </label>
+>        <label for="name">Name: </label>
 >        <input type="text" id="name" name="name">
 >        <button type="submit">Send</button>
 > </form>
