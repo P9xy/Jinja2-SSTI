@@ -29,7 +29,7 @@ So, as we said, we are going to send the data (name) via an HTML form with POST 
 > 
 
 ## Set up
-> [!NOTE] As usual, it is recommended to create a Python virtual environnment, first to clean the project after using it and more importantly to avoid potentially breaking you main installation.]
+> [!Note] As usual, it is recommended to create a Python virtual environnment, first to clean the project after using it and more importantly to avoid potentially breaking you main installation.]
 > To do so :
 > ```
 > python3 -m venv ssti-lab
