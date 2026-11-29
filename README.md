@@ -27,3 +27,21 @@ So, as we said, we are going to send the data (name) via an HTML form with POST 
 > </form>
 > ```
 > 
+
+## Set up
+> [!As usual, it is recommended to create a Python virtual environnment, first to clean the project after using it and more importantly to avoid potentially breaking you main installation.]
+> To do so :
+> ```
+> python3 -m venv ssti-lab
+> cd ssti-lab
+> source bin/activate (alternatively Scripts\activate or sth similar on Windows)
+> ```
+>
+> git clone https://github.com/P9xy/Jinja2-SSTI.git
+> cd Jinja2-SSTI
+> pip install -r requirements.txt
+
+**Once satisfied**, you can run the server using `python3 vulnerable_app.py`. It will print the URL or the port to reach the service on your local machine. Typically http://127.0.0.1:5000.
+Click on the link and you will see a very simple web page. It is our lab and we are going to try to exploit it in order to execute arbitrary commands on our machine. 
+> [!Be careful]
+> This lab is not a complete and isolated VM or a container in any way and the Python venv doesn't aim to protect or isolate your system against a bad command. Doing harmful actions to the lab will directly impact you system as it runs on it.  
