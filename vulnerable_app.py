@@ -3,7 +3,7 @@ from flask import Flask, render_template_string, render_template, request
 app = Flask(__name__)
 
 @app.route("/", methods=["GET", "POST"])
-def accueil():
+def main():
     name=None
     message=None
     if request.method == "POST":
