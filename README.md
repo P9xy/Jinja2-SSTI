@@ -59,7 +59,7 @@ Also we can notice that the title has changed, it is not 'Test SSTI' anymore but
 
 Remember what we talked about at the beginning? Jinja2 right, and Jinja2 is well-known for the critical vulnerabilities it can introduces into a web application when it is used in a bad way.
 
-Indeed, it happens that when a web-app is not separating correctly the template from user inputs, an expression like {{ 1+2 }} or {{ 7*7 }} can be rendered into 1+2 = 3 and 7*7 = 49. Which is not what we want because we want to display literally the input and not interpret the interpret it, because an attacker could craft a payload to execute remote code and compromise the server.
+Indeed, it happens that when a web-app is not separating correctly the template from user inputs, an expression like {{ 1+2 }} or {{ 7 * 7 }} can be rendered into 1+2 = 3 and 7 * 7 = 49. Which is not what we want because we want to display literally the input and not interpret the interpret it, because an attacker could craft a payload to execute remote code and compromise the server.
 
 Sending {{ 1+2 }} to the form shows 'Welcome 3' which confirms that the lab is vulnerable to a Jinja2 type SSTI.
 Now that we have identified the vulnerability, in an isolated machine we could go further by using a payload that let us execute arbitrary code to the server :
