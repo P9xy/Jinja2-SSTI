@@ -103,6 +103,6 @@ def main():
 ## Conclusion
 
 > This little lab on SSTI fundamentals and Jinja2 is now finished. We saw the basic utility of a template engine, how to use it, how it could be vulnerable and exploited in a bad use.
-> I learned a lot myself doing this explanation and lab, I hope that you enjoyed doing it and maybe learned something. If you have any advice or correction about the content or another method/technic anything, don't hesitate to contact me via the Issues.
+> I learned a lot doing this explanation and lab, I hope that you enjoyed doing it and maybe learned something. If you have any advice or correction about the content or another method/technic anything, don't hesitate to contact me via the Issues.
 > 
 
