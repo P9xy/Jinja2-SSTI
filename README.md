@@ -43,5 +43,5 @@ So, as we said, we are going to send the data (name) via an HTML form with POST 
 
 **Once satisfied**, you can run the server using `python3 vulnerable_app.py`. It will print the URL or the port to reach the service on your local machine. Typically http://127.0.0.1:5000.
 Click on the link and you will see a very simple web page. It is our lab and we are going to try to exploit it in order to execute arbitrary commands on our machine. 
-> [!Be careful]
+> [!Be_careful]
 > This lab is not a complete and isolated VM or a container in any way and the Python venv doesn't aim to protect or isolate your system against a bad command. Doing harmful actions to the lab will directly impact you system as it runs on it.  
