@@ -80,7 +80,7 @@ Now that we have identified the vulnerability, in an isolated machine we could g
 >
 > return render_template("index.html", name=name, message=message)
 > ```
-> If the request method is POST (if the user clicked the button) -> it enters the conditional bloc. In it, there is a new definition of the two variables. First, we get the value of the user input from the form and store it in name so if the user entered {{ 7*7 }} it is literally stored like that in name. Then, and that's where the troubles come, we give directly to Jinja2the result of name concatenated with another string ("concatenated"). But the fact is that passing to Jinja2 the value {{ 7*7 }} is the vulnerability, because Jinja2 will interprets it and thus message will now be 49 and not {{ 7*7 }}.
+> If the request method is POST (if the user clicked the button) -> it enters the conditional bloc. In it, there is a new definition of the two variables. First, we get the value of the user input from the form and store it in name so if the user entered {{ 7 * 7 }} it is literally stored like that in name. Then, and that's where the troubles come, we give directly to Jinja2the result of name concatenated with another string ("concatenated"). But the fact is that passing to Jinja2 the value {{ 7 * 7 }} is the vulnerability, because Jinja2 will interprets it and thus message will now be 49 and not {{ 7 * 7 }}.
 
 > That's why you should never give a data controlled by the user as the source of the template that the template engine will interpret.
 >
