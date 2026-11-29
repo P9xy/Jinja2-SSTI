@@ -63,7 +63,7 @@ Remember what we talked about at the beginning? Jinja2 right, and Jinja2 is well
 Indeed, it happens that when a web-app is not separating correctly the template from user inputs, an expression like {{ 1+2 }} or {{ 7 * 7 }} can be rendered into 1+2 = 3 and 7 * 7 = 49. Which is not what we want because we want to display literally the input and not interpret the interpret it, because an attacker could craft a payload to execute remote code and compromise the server.
 
 Sending {{ 1+2 }} to the form shows 'Welcome 3' which confirms that the lab is vulnerable to a Jinja2 type SSTI.
-Now that we have identified the vulnerability, in an isolated machine we could go further by using a payload that let us execute arbitrary code to the server :
+Now that we have identified the vulnerability, in an isolated machine we could go further by using a payload that let us execute arbitrary code on the server :
 > `{{ self._TemplateReference__context.cycler.__init__.__globals__.os.popen('whoami').read() }}` (see Rémi Gascou, Podalirus, https://podalirius.net/en/articles/grehack-2021-optimizing-ssti-payloads-for-jinja2/)
 
 ## What introduces the vulnerability, and how to fix it
